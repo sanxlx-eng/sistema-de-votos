@@ -1,0 +1,9 @@
+{
+  "name": "votacion-en-vivo",
+  "version": "1.0.0",
+  "description": "Votacion en vivo para reuniones: entran por QR, sin cuentas.",
+  "main": "votacion.js",
+  "scripts": { "start": "node votacion.js" },
+  "engines": { "node": ">=18" },
+  "private": true
+}

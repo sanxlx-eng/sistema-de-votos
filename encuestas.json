@@ -1,0 +1,20 @@
+{
+  "_ayuda": "Escribe aqui tus encuestas antes de la reunion. Se cargan solas al arrancar. 'abierta': false = queda oculta hasta que el moderador la abra; true = se puede votar desde el inicio.",
+  "encuestas": [
+    {
+      "titulo": "Plan del trimestre",
+      "abierta": false,
+      "preguntas": [
+        { "pregunta": "¿Que priorizamos en el primer trimestre?", "respuestas": ["Producto", "Ventas", "Soporte"] },
+        { "pregunta": "¿Cuando arrancamos?", "respuestas": ["Enero", "Febrero", "Marzo"] }
+      ]
+    },
+    {
+      "titulo": "Reuniones del equipo",
+      "abierta": false,
+      "preguntas": [
+        { "pregunta": "¿Cada cuanto nos reunimos?", "respuestas": ["Semanal", "Quincenal", "Mensual"] }
+      ]
+    }
+  ]
+}
